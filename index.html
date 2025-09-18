@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Penki Gowri Sankara Rao — Portfolio</title>
+  <meta name="description" content="Portfolio of Penki Gowri Sankara Rao — Web Developer and Data Analyst." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="noise"></div>
+  <div class="scroll-progress"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#hero">PGSR</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="section hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">Available for Work</div>
+          <h1><span class="hi">Hello</span>, I'm <span class="gradient-text">Penki Gowri Sankara Rao</span></h1>
+          <p class="subtitle">Full-Stack Web Developer • Data Analyst • Problem Solver</p>
+          <p class="hero-desc">I craft beautiful, performant web applications and turn complex data into actionable insights. Passionate about creating digital experiences that make a difference.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">
+              <span>View My Work</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </a>
+            <a class="btn ghost" href="Penki-Gowri-Sankara-Rao-Resume.pdf" target="_blank" rel="noopener">
+              <span>Download Resume</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+            </a>
+          </div>
+          <div class="meta">
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Vizianagaram, Andhra Pradesh, India</span>
+            </div>
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <a href="mailto:penkigowrisankararao@gmail.com">penkigowrisankararao@gmail.com</a>
+            </div>
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <a href="tel:+917013025630">+91 70130 25630</a>
+            </div>
+          </div>
+        </div>
+        <div class="avatar-wrap circle">
+          <div class="ring"></div>
+          <div class="ring-2"></div>
+          <img src="profile.jpg" alt="Portrait of Penki Gowri Sankara Rao" class="avatar" />
+          <div class="status-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about reveal">
+      <div class="wrap">
+        <h2>About</h2>
+        <p>
+          I’m a full‑stack web developer and data analyst passionate about building fast, accessible, and delightful digital products. I enjoy turning complex problems into intuitive experiences and crafting performant UIs with clean code.
+        </p>
+        <div class="edu-grid">
+          <div class="card">
+            <h3>Avanthi Institute of Engineering and Technology</h3>
+            <p>B.Sc. in Computer Science — CGPA 8.0</p>
+            <p>Dec 2021 – May 2025</p>
+          </div>
+          <div class="card">
+            <h3>Narayana Junior College</h3>
+            <p>Intermediate (MPC) — 9.3</p>
+            <p>June 2019 – May 2021</p>
+          </div>
+          <div class="card">
+            <h3>Tammi Naidu Public School</h3>
+            <p>SSC — 9.8</p>
+            <p>May 2019</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="section stats reveal">
+      <div class="wrap stats-wrap">
+        <div class="stat"><span class="num" data-count="12">0</span><span class="label">Projects</span></div>
+        <div class="stat"><span class="num" data-count="2">0</span><span class="label">Internships</span></div>
+        <div class="stat"><span class="num" data-count="6">0</span><span class="label">Certificates</span></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section experience reveal">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-header">
+              <h3>Web Developer Intern — GIT Institute</h3>
+              <span>Aug 2023 – Oct 2023</span>
+            </div>
+            <ul>
+              <li>Built a responsive eCommerce platform with HTML5, CSS3, JavaScript, Bootstrap.</li>
+              <li>Improved page load by 25% and user engagement by ~20%.</li>
+              <li>Integrated predictive search and interactive showcases; 30% faster discovery.</li>
+              <li>Partnered with backend to reach 99.9% data accuracy across platforms; reduced sync errors by 25%.</li>
+              <li>Achieved 99.5% cross‑device compatibility via testing and debugging.</li>
+            </ul>
+          </div>
+          <div class="t-item">
+            <div class="t-header">
+              <h3>Data Analyst Intern — Smart Bridge</h3>
+              <span>Feb 2024 – May 2024</span>
+            </div>
+            <ul>
+              <li>Analyzed student performance metrics; helped boost pass rates by 20%.</li>
+              <li>Increased engagement by 15% through targeted insights.</li>
+              <li>Built Excel/Tableau dashboards; cut report time by 30% and improved efficiency by 20%.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services reveal">
+      <div class="wrap">
+        <div class="section-header">
+          <h2>What I Do</h2>
+          <p class="section-subtitle">Comprehensive solutions for your digital needs</p>
+        </div>
+        <div class="services-grid">
+          <div class="s-card">
+            <div class="s-icon">🎨</div>
+            <div class="s-content">
+              <h3>Frontend Development</h3>
+              <p>Creating responsive, interactive user interfaces with modern frameworks and performance optimization.</p>
+              <ul class="s-features">
+                <li>Responsive Design</li>
+                <li>Performance Optimization</li>
+                <li>User Experience</li>
+                <li>Cross-browser Compatibility</li>
+              </ul>
+            </div>
+          </div>
+          <div class="s-card">
+            <div class="s-icon">⚙️</div>
+            <div class="s-content">
+              <h3>Backend Development</h3>
+              <p>Building robust server-side applications and APIs with scalable architecture and database integration.</p>
+              <ul class="s-features">
+                <li>RESTful APIs</li>
+                <li>Database Design</li>
+                <li>Server Architecture</li>
+                <li>Security Implementation</li>
+              </ul>
+            </div>
+          </div>
+          <div class="s-card">
+            <div class="s-icon">📊</div>
+            <div class="s-content">
+              <h3>Data Analytics</h3>
+              <p>Transforming raw data into actionable insights through visualization and statistical analysis.</p>
+              <ul class="s-features">
+                <li>Data Visualization</li>
+                <li>Statistical Analysis</li>
+                <li>Dashboard Creation</li>
+                <li>Business Intelligence</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="stack" class="section stack reveal">
+      <div class="wrap">
+        <div class="section-header">
+          <h2>Technologies I Work With</h2>
+          <p class="section-subtitle">Tools and technologies that power my projects</p>
+        </div>
+        <div class="tech-categories">
+          <div class="tech-category">
+            <h4>Frontend</h4>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Bootstrap</span>
+              <span class="tech-tag">React</span>
+            </div>
+          </div>
+          <div class="tech-category">
+            <h4>Backend</h4>
+            <div class="tech-tags">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Java</span>
+            </div>
+          </div>
+          <div class="tech-category">
+            <h4>Database & Tools</h4>
+            <div class="tech-tags">
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Tableau</span>
+              <span class="tech-tag">Excel</span>
+              <span class="tech-tag">GitHub</span>
+              <span class="tech-tag">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section projects reveal">
+      <div class="wrap">
+        <div class="title-row">
+          <h2>Featured Projects</h2>
+          <a class="btn ghost small" href="#contact">Hire Me</a>
+        </div>
+        <div class="grid">
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">💝</div>
+            </div>
+            <div class="project-content">
+              <div class="p-head">
+                <h3>Kind Hearts — Community Support Web App</h3>
+                <span>May 2024 – Aug 2024</span>
+              </div>
+              <p>A comprehensive full‑stack web application designed to foster community support and resource sharing. The platform enables over 150 community members to upload, organize, and share essential resources, creating a collaborative ecosystem for mutual aid.</p>
+              <div class="project-stats">
+                <div class="stat-item">
+                  <span class="stat-number">150+</span>
+                  <span class="stat-label">Active Users</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">40%</span>
+                  <span class="stat-label">Engagement Boost</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">25%</span>
+                  <span class="stat-label">Resource Sharing</span>
+                </div>
+              </div>
+              <ul class="tags">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Data Management</li><li>Excel Integration</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link">Live Demo</a>
+                <a href="#" class="project-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">🔔</div>
+            </div>
+            <div class="project-content">
+              <div class="p-head">
+                <h3>Alert Notification System</h3>
+                <span>Mar 2024 – Jun 2024</span>
+              </div>
+              <p>An intelligent Python‑based security system that monitors laptop access patterns and automatically dispatches real‑time notifications for unauthorized access attempts. Features advanced background processing and mobile integration for comprehensive security coverage.</p>
+              <div class="project-stats">
+                <div class="stat-item">
+                  <span class="stat-number">40%</span>
+                  <span class="stat-label">False Positive Reduction</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">99.9%</span>
+                  <span class="stat-label">Accuracy Rate</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">Real-time</span>
+                  <span class="stat-label">Alert Speed</span>
+                </div>
+              </div>
+              <ul class="tags">
+                <li>Python</li><li>smtplib</li><li>Automation</li><li>Security</li><li>Mobile Notifications</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link">GitHub</a>
+                <a href="#" class="project-link">Documentation</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">🍕</div>
+            </div>
+            <div class="project-content">
+              <div class="p-head">
+                <h3>Campus Food Delivery App</h3>
+                <span>Jan 2023 – Project Expo Winner</span>
+              </div>
+              <p>An innovative campus food delivery application that revolutionized order processing efficiency. The app features a streamlined queuing system that eliminates duplicate orders and significantly reduces wait times during peak hours.</p>
+              <div class="project-stats">
+                <div class="stat-item">
+                  <span class="stat-number">90%</span>
+                  <span class="stat-label">Duplicate Orders Eliminated</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">15min</span>
+                  <span class="stat-label">Wait Time Reduction</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">30%</span>
+                  <span class="stat-label">Processing Efficiency</span>
+                </div>
+              </div>
+              <ul class="tags">
+                <li>Mobile App</li><li>Queue Management</li><li>Real-time Updates</li><li>User Interface</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link">Award Winner</a>
+                <a href="#" class="project-link">Case Study</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section skills reveal">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-col">
+            <h4>Programming</h4>
+            <ul>
+              <li>Java, JavaScript, C, Python (Basics)</li>
+            </ul>
+          </div>
+          <div class="skill-col">
+            <h4>Web</h4>
+            <ul>
+              <li>HTML5, CSS3, Bootstrap, JavaScript frameworks</li>
+            </ul>
+          </div>
+          <div class="skill-col">
+            <h4>Backend & Tools</h4>
+            <ul>
+              <li>Flask, Node.js, Express, Visual Studio, Eclipse</li>
+            </ul>
+          </div>
+          <div class="skill-col">
+            <h4>Data & DB</h4>
+            <ul>
+              <li>MySQL, Excel, Tableau</li>
+            </ul>
+          </div>
+          <div class="skill-col">
+            <h4>Version Control</h4>
+            <ul>
+              <li>GitHub</li>
+            </ul>
+          </div>
+          <div class="skill-col">
+            <h4>Soft Skills</h4>
+            <ul>
+              <li>Team Leadership, Collaboration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates & Achievements -->
+    <section class="section certs reveal">
+      <div class="wrap">
+        <h2>Certificates</h2>
+        <ul class="list two-col">
+          <li>Basics of Python Programming — Jul 2023</li>
+          <li>Back‑end Development with Node.js & Express — Apr 2024</li>
+          <li>Errors in JAVA (Great Learning) — Jun 2024</li>
+          <li>Intro to Web Development (HTML, CSS, JS) — edX — Jun 2024</li>
+          <li>TCS iON Career Edge — Young Professional — Aug 2024</li>
+        </ul>
+        <h2>Achievements</h2>
+        <ul class="list">
+          <li>Runner‑Up at Project Expo (Avanthi IET, Jan 2023) for campus food delivery app; eliminated 90% duplicate orders and cut wait times by 15 minutes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact reveal">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>I’m open to full‑time roles and freelance projects.</p>
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:penkigowrisankararao@gmail.com">
+            <span>Email</span>
+            <strong>penkigowrisankararao@gmail.com</strong>
+          </a>
+          <a class="contact-card" href="tel:+917013025630">
+            <span>Phone</span>
+            <strong>+91 70130 25630</strong>
+          </a>
+          <a class="contact-card" href="https://github.com/gowrisankararao" target="_blank" rel="noopener">
+            <span>GitHub</span>
+            <strong>@gowrisankararao</strong>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/gowrisankararao" target="_blank" rel="noopener">
+            <span>LinkedIn</span>
+            <strong>/in/gowrisankararao</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-content">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <h3>Penki Gowri Sankara Rao</h3>
+            <p>Full-Stack Developer & Data Analyst</p>
+            <p class="footer-desc">Building digital experiences that make a difference. Available for freelance projects and full-time opportunities.</p>
+          </div>
+          
+          <div class="footer-links">
+            <div class="link-group">
+              <h4>Navigation</h4>
+              <a href="#about">About</a>
+              <a href="#experience">Experience</a>
+              <a href="#projects">Projects</a>
+              <a href="#skills">Skills</a>
+              <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="link-group">
+              <h4>Services</h4>
+              <a href="#services">Web Development</a>
+              <a href="#services">Data Analysis</a>
+              <a href="#services">UI/UX Design</a>
+              <a href="#contact">Consulting</a>
+            </div>
+            
+            <div class="link-group">
+              <h4>Connect</h4>
+              <a href="mailto:penkigowrisankararao@gmail.com">Email</a>
+              <a href="tel:+917013025630">Phone</a>
+              <a href="Penki-Gowri-Sankara-Rao-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="footer-social">
+          <div class="social-links">
+            <a href="https://github.com/gowrisankararao" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77a5.07 5.07 0 0 0-.41-1.91c-1.35-.49-2.78.19-2.78 1.91a1.8 1.8 0 0 0 .5 1.25 1.8 1.8 0 0 0 .5 1.25c-1.7.19-3.5-.85-4.6-1.25a5.44 5.44 0 0 0-5.5 0c-1.1.4-2.9 1.44-4.6 1.25a1.8 1.8 0 0 0 .5-1.25 1.8 1.8 0 0 0 .5-1.25c0-1.72-1.43-2.4-2.78-1.91a5.07 5.07 0 0 0-.41 1.91A5.44 5.44 0 0 0 2 8.5c0 5.46 3.3 6.65 6.44 7a3.37 3.37 0 0 0-.94 2.61V19"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/gowrisankararao" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <a href="https://twitter.com/gowrisankararao" target="_blank" rel="noopener" class="social-link" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/gowrisankararao" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/gowrisankararao" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>© <span id="year"></span> Penki Gowri Sankara Rao. All rights reserved.</p>
+            <p class="credit">Design inspired by <a href="https://aayushbharti.in/projects" target="_blank" rel="noopener">Aayush Bharti</a></p>
+          </div>
+          <div class="footer-cta">
+            <a href="#contact" class="btn primary small">Let's Work Together</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
